@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+node_modules/
+
+# Next.js and build output
+.next
+out
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables containing secrets
+.env
+.env.*
+!.env.example
+.env*.local
+
+# TypeScript build information
+*.tsbuildinfo
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*~
